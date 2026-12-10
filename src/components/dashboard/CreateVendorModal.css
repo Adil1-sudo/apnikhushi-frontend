@@ -1,0 +1,7 @@
+/* Reuses base modal styles from VendorActionModal.css */
+.create-vendor-form { display: flex; flex-direction: column; gap: 16px; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 576px) {
+  .create-vendor-form .form-row { grid-template-columns: 1fr; }
+}

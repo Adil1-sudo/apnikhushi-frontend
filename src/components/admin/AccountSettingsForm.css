@@ -1,0 +1,8 @@
+/* --- RESPONSIVE --- */
+@media (max-width: 992px) {
+
+    /* Fallback for 3-column layout to 1 column */
+    .form-grid[style*="repeat(3"] {
+        grid-template-columns: 1fr !important;
+    }
+}

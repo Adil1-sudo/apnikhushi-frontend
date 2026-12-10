@@ -1,0 +1,100 @@
+/* Reuses .modal-backdrop, .modal-content, .modal-close from VendorActionModal.css */
+/* If these are in separate files, you can copy the base modal styles or merge both modal CSS files */
+
+.inquiry-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #F3E8F4;
+    color: #7B3F81;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.modal-header .status-pill {
+    margin-left: auto;
+}
+
+.modal-message-box {
+    background-color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+    padding: 16px;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.modal-message-box svg {
+    color: var(--color-primary);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.modal-message-box small {
+    display: block;
+    font-size: 0.65rem;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.modal-message-box p {
+    font-size: 0.9rem;
+    color: var(--color-text-main);
+    line-height: 1.5;
+}
+
+.inquiry-quick-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.quick-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: var(--border-radius-sm);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: opacity var(--transition-fast);
+}
+
+.quick-btn:hover {
+    opacity: 0.9;
+}
+
+.quick-btn.call {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.quick-btn.whatsapp {
+    background-color: var(--color-success);
+    color: white;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 576px) {
+    .inquiry-quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-header {
+        flex-wrap: wrap;
+    }
+
+    .modal-header .status-pill {
+        margin-left: 0;
+    }
+}

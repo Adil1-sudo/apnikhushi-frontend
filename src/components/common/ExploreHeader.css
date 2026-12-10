@@ -1,0 +1,137 @@
+.explore-header-section {
+    background-color: var(--color-primary-hover);
+    color: white;
+    padding: 120px 0 100px;
+    /* Top padding accounts for global fixed header */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle decorative background element based on the image */
+.explore-header-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+        circle,
+        rgba(212, 170, 75, 0.35) 0.5px,
+        transparent 2.5px
+    );
+    background-size: 36px 36px;
+    background-position: 0 0;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.explore-header-content {
+    position: relative;
+    z-index: 2;
+}
+
+.breadcrumbs {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: var(--color-dark-text-muted);
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.breadcrumbs .divider {
+    margin: 0 8px;
+}
+
+.breadcrumbs .active {
+    color: var(--color-accent);
+}
+
+.explore-title {
+    font-size: 3.5rem;
+    font-family: var(--font-heading);
+    margin-bottom: 12px;
+}
+
+.explore-title .accent-text {
+    color: var(--color-accent);
+    font-style: italic;
+    font-family: var(--font-accent);
+}
+
+.explore-subtitle {
+    color: var(--color-dark-text-muted);
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+}
+
+.explore-badges {
+    display: flex;
+    gap: 15px;
+}
+
+.header-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+.head_icon{
+    top: 10%;
+    left: 75%;
+    position: absolute;
+    svg{
+        width: 300PX;
+        opacity: 0.1;
+        height: 300PX;
+        color: var(--color-accent);
+    }
+}
+
+.custom-shape-divider-bottom-1795461353 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1795461353 svg {
+    position: relative;
+    display: block;
+    width: calc(102% + 1.3px);
+    height: 49px;
+}
+
+.custom-shape-divider-bottom-1795461353 .shape-fill {
+    fill: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .explore-title {
+        font-size: 2.5rem;
+    }
+
+    .explore-header-section {
+        padding: 100px 0 40px;
+    }
+    .custom-shape-divider-bottom-1795461353{
+        display: none;
+    }
+    .head_icon{
+    top: 40%;
+    left: 50%;
+    position: absolute;
+    svg{
+        width: 200PX;
+        opacity: 0.1;
+        height: 200PX;
+        color: var(--color-accent);
+    }
+}
+}

@@ -1,0 +1,31 @@
+.venue-details-page {
+  background-color: var(--color-bg-main);
+  min-height: 100vh;
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.venue-details-page > section {
+  background-color: var(--color-bg-main);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.venue-details-page > section:last-child {
+  padding-bottom: 60px;
+}
+
+.venue-gallery-section + .venue-about-section,
+.venue-about-section + .venue-facilities-section {
+  padding-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .venue-details-page > section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+}

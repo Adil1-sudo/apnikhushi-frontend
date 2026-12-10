@@ -1,0 +1,77 @@
+.how-we-help-section {
+    background-color: var(--color-primary-hover);
+    padding: 80px 0;
+    color: white;
+}
+
+.how-we-help-title {
+    font-size: 2.8rem;
+    font-family: var(--font-heading);
+    margin-bottom: 50px;
+}
+
+.accent-text-italic {
+    color: var(--color-accent);
+    font-family: var(--font-accent);
+    font-style: italic;
+}
+
+.help-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    text-align: left;
+}
+
+.help-card {
+    border-radius: var(--border-radius-lg);
+    padding: 40px;
+}
+
+.dark-bg {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.help-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.help-card h3 {
+    font-size: 1.8rem;
+    font-family: var(--font-heading);
+    margin-bottom: 25px;
+}
+
+.help-card ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.help-card li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    color: var(--color-dark-text-muted);
+}
+
+.gold-icon {
+    color: var(--color-accent);
+}
+
+@media (max-width: 992px) {
+    .help-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}

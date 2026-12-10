@@ -1,0 +1,122 @@
+.venue-gallery-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  position: relative;
+  z-index: 1;
+  background: var(--color-bg-main);
+}
+
+.btn-view-photos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid var(--color-border);
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.btn-view-photos:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 15px;
+  height: 450px;
+  max-height: 450px;
+  overflow: hidden;
+  border-radius: var(--border-radius-md);
+}
+.gallery-sub-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
+  height: 100%;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  height: 100%;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+.gallery-item:hover img { transform: scale(1.03); }
+
+.gallery-item.clickable { cursor: pointer; }
+.gallery-hover-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(42, 22, 26, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+.gallery-item.clickable:hover .gallery-hover-overlay { opacity: 1; }
+
+.img-label {
+  position: absolute;
+  bottom: 15px; left: 15px;
+  background-color: rgba(43, 43, 43, 0.7);
+  backdrop-filter: blur(4px);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.more-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(42, 22, 26, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  backdrop-filter: blur(2px);
+}
+.more-overlay span {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+.more-overlay small {
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+.gallery-grid.single {
+  grid-template-columns: 1fr;
+  height: 450px;
+}
+
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    max-height: none;
+  }
+  .main-img { height: 350px; }
+  .gallery-sub-grid { height: 300px; }
+}
+@media (max-width: 576px) {
+  .gallery-sub-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, 200px);
+    height: auto;
+  }
+}

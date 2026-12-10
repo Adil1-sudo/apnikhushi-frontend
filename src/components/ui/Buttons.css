@@ -1,0 +1,47 @@
+.ui-btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 24px;
+  border-radius: var(--border-radius-sm);
+  font-weight: 500;
+  transition: background-color var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+.ui-btn-primary:hover { background-color: var(--color-primary-hover); }
+
+.ui-btn-secondary {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+.ui-btn-secondary:hover { background-color: var(--color-primary); color: white; }
+
+.ui-btn-gold {
+  background-color: var(--color-accent);
+  color: var(--color-text-main);
+  padding: 12px 24px;
+  border-radius: var(--border-radius-sm);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+.ui-btn-gold:hover { background-color: #b89853; }

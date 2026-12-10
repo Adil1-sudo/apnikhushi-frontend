@@ -1,0 +1,194 @@
+.venue-hero-section {
+  position: relative;
+  padding-top: 120px;
+  padding-bottom: 60px;
+  background-color: var(--color-primary-hover);
+  overflow: hidden;
+  min-height: auto;
+}
+
+.venue-hero-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 100%;
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+}
+.venue-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 110%;
+    background: linear-gradient(to bottom, rgba(42, 22, 26, 0.7) 0%, rgba(42, 22, 26, 0.95) 100%);
+}
+
+.venue-hero-content {
+    position: relative;
+    color: white;
+    padding-bottom: 40px;
+}
+
+.venue-breadcrumbs {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: var(--color-dark-text-muted);
+    margin-bottom: 24px;
+}
+
+.venue-breadcrumbs .divider {
+    margin: 0 8px;
+}
+
+.venue-breadcrumbs .active {
+    color: white;
+    font-weight: 500;
+}
+
+.venue-badges {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.verified-badge,
+.rating-badge {
+    font-size: 0.65rem;
+    padding: 40px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.verified-badge {
+    background-color: rgba(43, 43, 43, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.rating-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.venue-main-title {
+    font-size: 4rem;
+    margin-bottom: 24px;
+    font-family: var(--font-heading);
+}
+
+.venue-key-info {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.venue-key-info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Navigation Tabs */
+.venue-nav-tabs {
+    width: 100%;
+    margin-top: 2%;
+    position: absolute;
+    background-color: var(--color-bg-main);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.venue-tabs-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tabs-left {
+    display: flex;
+    gap: 30px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 20px 0;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all var(--transition-fast);
+}
+
+.tab-btn:hover {
+    color: var(--color-text-main);
+}
+
+.tab-btn.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+
+.tabs-right {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.icon-btn:hover {
+    color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .venue-main-title {
+        font-size: 2.5rem;
+    }
+
+    .tabs-left {
+        overflow-x: auto;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .tab-btn {
+        white-space: nowrap;
+    }
+
+    .venue-tabs-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tabs-right {
+        padding-bottom: 15px;
+    }
+}
+
+.venue-breadcrumbs a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.venue-breadcrumbs a:hover { color: var(--color-accent); }
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}

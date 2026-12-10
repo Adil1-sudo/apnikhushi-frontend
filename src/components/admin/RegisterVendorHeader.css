@@ -1,0 +1,72 @@
+.register-vendor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.breadcrumbs {
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.breadcrumbs .active {
+    color: var(--color-text-main);
+    font-weight: 500;
+}
+
+.breadcrumbs span {
+    color: #ccc;
+}
+
+.header-left h1 {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    color: var(--color-text-main);
+    margin-bottom: 6px;
+}
+
+.header-left p {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+
+.vendor-id-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #FCF9EA;
+    border: 1px solid #F2E8C6;
+    color: var(--color-pending);
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .register-vendor-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-left h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-left h1 {
+        font-size: 1.7rem;
+    }
+
+    .breadcrumbs {
+        flex-wrap: wrap;
+    }
+}

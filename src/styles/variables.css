@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  /* Colors */
+  --color-bg-main: #FCFAF6; /* Warm Ivory */
+  --color-bg-card: #FFFFFF;
+  --color-primary: #6E1F2E; /* Burgundy */
+  --color-primary-hover: #3f0f1f; /* Dark Burgundy */
+  --color-accent: #C9A961; /* Champagne Gold */
+  --color-text-main: #2B2B2B; /* Charcoal */
+  --color-text-secondary: #77716F;
+  --color-border: #E9E1D9;
+  
+  /* Status Colors */
+  --color-success: #287A52;
+  --color-pending: #B7791F;
+  --color-rejected: #B42318;
+
+  /* Dark Theme Colors (for Hero & Footer) */
+  --color-dark-bg: #2A161A; /* Deep burgundy/brown base for hero */
+  --color-dark-text: #FFFFFF;
+  --color-dark-text-muted: #D1C8C5;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-accent: 'Cormorant Garamond', serif;
+
+  /* Spacing & Layout */
+  --max-width: 1200px;
+  --border-radius-sm: 6px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 24px;
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Reusable Container */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}

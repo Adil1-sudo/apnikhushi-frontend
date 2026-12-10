@@ -1,0 +1,245 @@
+.venue-packages-section {
+    padding: 60px 20px;
+}
+
+.packages-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.packages-title {
+    font-size: 2.5rem;
+    font-family: var(--font-heading);
+}
+
+.illustrative-badge {
+    background-color: #FCF9EA;
+    color: var(--color-pending);
+    border: 1px solid #F2E8C6;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.package-card {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.package-card.popular {
+    background-color: var(--color-primary-hover);
+    color: white;
+    border: none;
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.popular-tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-accent);
+    color: var(--color-text-main);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.package-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.pkg-price {
+    font-size: 2rem;
+    font-family: var(--font-heading);
+    margin-bottom: 8px;
+    color: var(--color-primary);
+}
+
+.pkg-price span {
+    font-size: 0.9rem;
+    font-family: var(--font-body);
+    color: var(--color-text-secondary);
+}
+
+.popular .pkg-price {
+    color: var(--color-accent);
+}
+
+.popular .pkg-price span {
+    color: var(--color-dark-text-muted);
+}
+
+.pkg-capacity {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 24px;
+}
+
+.popular .pkg-capacity {
+    color: var(--color-dark-text-muted);
+}
+
+.pkg-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pkg-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+.pkg-features svg {
+    color: var(--color-success);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.popular .pkg-features svg {
+    color: var(--color-accent);
+}
+
+.btn-pkg {
+    width: 100%;
+    padding: 14px;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.btn-pkg.outline {
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+}
+
+.btn-pkg.outline:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.btn-pkg.filled {
+    background-color: var(--color-accent);
+    border: none;
+    color: var(--color-text-main);
+}
+
+.btn-pkg.filled:hover {
+    background-color: #b89853;
+}
+
+.packages-note {
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    margin-top: 20px;
+    text-align: center;
+}
+
+@media (max-width: 992px) {
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card.popular {
+        transform: none;
+    }
+
+    .packages-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+.pkg-price {
+    font-size: 2rem;
+    font-family: var(--font-heading);
+    margin-bottom: 8px;
+}
+
+.pkg-description {
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+.package-card.popular .pkg-description {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.pkg-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+.pkg-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.pkg-btn:hover {
+    opacity: 0.9;
+}
+
+.pkg-btn.call {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.pkg-btn.whatsapp {
+    background-color: var(--color-success);
+    color: white;
+}
+
+.package-card.popular .pkg-btn.call {
+    background-color: var(--color-accent);
+    color: var(--color-text-main);
+}

@@ -1,0 +1,13 @@
+.vl-page {
+    display: flex;
+    flex-direction: column;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .vl-page {
+        gap: 0;
+    }
+}

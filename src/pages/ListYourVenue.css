@@ -1,0 +1,99 @@
+.list-venue-page {
+    background-color: var(--color-bg-main);
+    min-height: 100vh;
+}
+
+.bottom-cta-banner-wrapper.container {
+    padding: 40px 20px;
+}
+
+.bottom-cta-banner {
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    padding: 80px 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+.banner-bg-image {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(42, 22, 26, 0.8) 0%, rgba(42, 22, 26, 0.95) 100%);
+    z-index: 2;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 3;
+    color: white;
+    max-width: 600px;
+}
+
+.banner-content h2 {
+    font-size: 2.5rem;
+    font-family: var(--font-heading);
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.accent-text-italic {
+    color: var(--color-accent);
+    font-family: var(--font-accent);
+    font-style: italic;
+}
+
+.banner-content p {
+    color: var(--color-dark-text-muted);
+    font-size: 1rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn-banner-gold, .btn-hero-whatsapp {
+    background-color: var(--color-accent);
+    color: var(--color-text-main);
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+ .btn-hero-whatsapp{
+    color: var(--color-dark-text);
+    background-color: var(--color-success);
+    &:hover{
+        background-color: #1c965b;
+    }
+ }
+.btn-banner-gold:hover {
+    background-color: #b89853;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .banner-content h2 {
+        font-size: 2rem;
+    }
+
+    .bottom-cta-banner {
+        padding: 60px 20px;
+    }
+}

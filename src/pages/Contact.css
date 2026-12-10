@@ -1,0 +1,18 @@
+.contact-section-container {
+    padding: 80px 20px;
+}
+
+.contact-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+    padding: 4% 0%;
+}
+
+@media (max-width: 992px) {
+    .contact-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}

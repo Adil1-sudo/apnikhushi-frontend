@@ -1,0 +1,72 @@
+.steps-section-dark {
+    background-color: var(--color-primary-hover);
+    padding: 30px 0;
+    color: white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.gold-label {
+    color: var(--color-accent);
+}
+
+.steps-main-title {
+    font-size: 2.3rem;
+    font-family: var(--font-heading);
+    margin: 10px 0 50px;
+}
+
+.steps-main-title .accent-text-italic {
+    color: var(--color-accent);
+    font-family: var(--font-accent);
+    font-style: italic;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.dark-step-card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius-md);
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.step-number {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--color-accent);
+    opacity: 0.5;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.dark-step-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    font-family: var(--font-heading);
+}
+
+.dark-step-card p {
+    font-size: 0.85rem;
+    color: var(--color-dark-text-muted);
+    line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+}

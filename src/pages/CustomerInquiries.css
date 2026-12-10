@@ -1,0 +1,53 @@
+.page-header-inquiries {
+    margin-bottom: 24px;
+}
+
+.page-header-inquiries h1 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--color-text-main);
+    margin-bottom: 8px;
+}
+
+.page-header-inquiries p {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+}
+
+.inquiry-alert-banner {
+    background-color: #FCF9EA;
+    border: 1px solid #F2E8C6;
+    padding: 14px 20px;
+    border-radius: var(--border-radius-sm);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.inquiry-alert-banner .alert-icon {
+    color: var(--color-pending);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.inquiry-alert-banner p {
+    font-size: 0.9rem;
+    color: var(--color-text-main);
+    font-weight: 500;
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+@media (max-width: 768px) {
+    .page-header-inquiries h1 {
+        font-size: 1.8rem;
+    }
+
+    .inquiry-alert-banner {
+        padding: 12px 15px;
+    }
+
+    .inquiry-alert-banner p {
+        font-size: 0.85rem;
+    }
+}

@@ -1,0 +1,62 @@
+.venue-facilities-section {
+    padding: 40px 20px;
+}
+
+.facilities-title {
+    font-size: 1.8rem;
+    margin: 10px 0 30px;
+    font-family: var(--font-heading);
+}
+
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.facility-card {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    padding: 20px;
+    border-radius: var(--border-radius-md);
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.facility-icon {
+    color: var(--color-primary);
+    background-color: var(--color-bg-main);
+    padding: 10px;
+    border-radius: var(--border-radius-sm);
+}
+
+.facility-card h4 {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.facility-card p {
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+}
+
+@media (max-width: 1200px) {
+    .facilities-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,208 @@
+.filter-sidebar {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-md);
+    padding: 24px;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+    /* Sticks below the fixed global header */
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: 20px;
+}
+
+.filter-header h2 {
+    font-size: 1.1rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.clear-btn {
+    color: var(--color-text-secondary);
+    font-size: 0.8rem;
+    text-decoration: underline;
+}
+.close_btn{
+    display: none;
+}
+
+.clear-btn:hover {
+    color: var(--color-primary);
+}
+
+.filter-group {
+    margin-bottom: 24px;
+}
+
+.filter-group label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: var(--color-bg-main);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+    padding: 10px 12px;
+}
+
+.input-with-icon input,
+.input-with-icon select {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px 0px;
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    padding-left: 28px;
+    appearance: none;
+}
+
+.field-icon {
+    position: absolute;
+    left: 12px;
+    color: var(--color-primary);
+}
+
+.dropdown-arrow {
+    position: absolute;
+    right: 12px;
+    color: var(--color-text-secondary);
+    pointer-events: none;
+}
+
+/* Capacity Radios */
+.capacity-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.capacity-radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.capacity-radio input {
+    display: none;
+}
+
+.capacity-radio.active,
+.capacity-radio:hover {
+    background-color: var(--color-bg-main);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.capacity-radio svg {
+    color: var(--color-primary);
+}
+
+.btn-clear-filters {
+    width: 100%;
+    padding: 12px;
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+    border-radius: 30px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    transition: all var(--transition-fast);
+}
+
+.btn-clear-filters:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.info-box {
+    background-color: #FCF9EA;
+    border: 1px solid #F2E8C6;
+    padding: 16px;
+    border-radius: var(--border-radius-sm);
+}
+
+.info-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    color: var(--color-pending);
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.info-box p {
+    font-size: 0.75rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .filter_header_btn{
+        gap: 12px;
+        display: flex;
+    }
+    .clear-btn{
+        gap: 15px;
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+    .close_btn{
+        width: 24px;
+        height: 24px;
+        display: flex;
+        padding: 0% 4%;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-dark-text);
+        border-radius: var(--border-radius-md);
+        background-color: var(--color-rejected);
+        svg{
+            width: 18px;
+            height: 18px;
+        }
+    }
+    .filter-sidebar {
+        margin: auto auto;
+        left: 15px;
+        right: 15px;
+        z-index: 1000;
+        height: 100vh;
+        overflow-y: auto;
+        position: fixed;
+        padding-bottom: 30%;
+        margin-bottom: 30px;
+    }
+}
+
+.filter-sidebar .capacity-radio svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}

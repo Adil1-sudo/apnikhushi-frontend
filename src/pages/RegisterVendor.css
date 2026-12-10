@@ -1,0 +1,12 @@
+.register-vendor-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 992px) {
+    .register-vendor-page {
+        padding-bottom: 20px;
+    }
+}

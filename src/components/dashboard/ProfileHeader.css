@@ -1,0 +1,194 @@
+.profile-header-card {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    margin-bottom: 24px;
+    overflow: hidden;
+    margin: 0% 2%;
+    width: 98%;
+}
+
+.header-main {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+}
+
+.venue-thumb img {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--border-radius-sm);
+    object-fit: cover;
+}
+
+.venue-info {
+    flex: 1;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.title-row h1 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.status-badge.published {
+    background-color: #E6F4EA;
+    color: var(--color-success);
+}
+
+.meta-info {
+    display: flex;
+    gap: 20px;
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    flex-wrap: wrap;
+}
+
+.meta-info span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-preview {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--color-primary);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--color-primary);
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.status-alert {
+    background-color: #E6F4EA;
+    color: var(--color-success);
+    padding: 12px 24px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    border-top: 1px solid #BCE3C5;
+    border-bottom: 1px solid #BCE3C5;
+}
+
+.status-alert svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.status-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--color-border);
+}
+
+.step {
+    padding: 16px 24px;
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.step:last-child {
+    border-right: none;
+}
+
+.step span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.step small {
+    font-size: 0.7rem;
+    color: #999;
+}
+
+.step.active span {
+    color: var(--color-success);
+}
+
+.step.review span {
+    color: #B7791F;
+}
+
+.step.rejected span {
+    color: var(--color-rejected);
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+
+@media (max-width: 992px) {
+    .header-main {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-preview {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .status-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .step:nth-child(2) {
+        border-right: none;
+    }
+
+    .step:nth-child(3),
+    .step:nth-child(4) {
+        border-top: 1px solid var(--color-border);
+    }
+    
+}
+
+@media (max-width: 576px) {
+    .status-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .step {
+        border-right: none;
+        border-top: 1px solid var(--color-border);
+    }
+
+    .step:first-child {
+        border-top: none;
+    }
+
+    .title-row h1 {
+        font-size: 1.5rem;
+    }
+    .profile-header-card {
+        width: 100%;
+        margin: 0%;
+    }
+
+}

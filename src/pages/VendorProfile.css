@@ -1,0 +1,40 @@
+.profile-grid-layout {
+    gap: 10px;
+    display: flex;
+    align-items: start;
+}
+
+.profile-grid-layout .profile-main-col{
+    width: 65%;
+    margin: 0% 2%;
+}
+.profile-grid-layout .profile-side-col{
+    width: 30%;
+}
+
+.active-form-container {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+@media (max-width: 1300px) {
+    .profile-grid-layout {
+        align-items: center;
+        flex-direction: column;
+    }
+    .profile-grid-layout .profile-main-col, .profile-grid-layout .profile-side-col{
+        width: 100%;
+    }
+}
