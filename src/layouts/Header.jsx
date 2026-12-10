@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { MapPin, Menu, X } from 'lucide-react';
+import logo from '../assets/logo.png';
 import './Header.css';
 
 const Header = () => {
@@ -11,8 +12,7 @@ const Header = () => {
       <div className="container header-container">
         {/* Logo */}
         <Link to="/" className="logo-area">
-          <div className="logo-circle">SC</div>
-          <span className="logo-text">ApniKhushi</span>
+          <img src={logo} alt="APNIKHUSHI" />
         </Link>
 
         {/* Desktop Navigation */}

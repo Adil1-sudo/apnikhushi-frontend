@@ -21,6 +21,10 @@ import VendorManagement from '../pages/VendorManagement';
 import RegisterVendor from '../pages/RegisterVendor';
 import VenueListingsManagement from '../pages/VenueListingsManagement';
 
+import PrivacyPolicy from '../pages/PrivacyPolicy';
+import TermsConditions from '../pages/TermsConditions';
+import CookiePolicy from '../pages/CookiePolicy';
+
 const route = createBrowserRouter([
         {
             path: '/',
@@ -49,6 +53,18 @@ const route = createBrowserRouter([
                 {
                     path: '/contact',
                     element: <Contact />,                            
+                },
+                {
+                    path: '/privacy',
+                    element: <PrivacyPolicy />,                            
+                },
+                {
+                    path: '/terms',
+                    element: <TermsConditions />,                            
+                },
+                {
+                    path: '/cookies',
+                    element: <CookiePolicy />,                            
                 },
                 {
                     path: '/login',

@@ -6,6 +6,10 @@ import { FaLinkedin } from "react-icons/fa6";
 import './ContactInfo.css';
 
 const ContactInfo = () => {
+  const whatsappLink = 'https://wa.me/923077277705';
+  const whatsappMessage = encodeURIComponent(
+    "Assalam-o-Alaikum ApniKhushi! I'm reaching out from your Contact Us page. I'd like to know more about listing my venue / booking a venue. Please help."
+  );
     return (
         <div className="contact-info-wrapper">
             <span className="section-label">CONTACT US</span>
@@ -17,7 +21,7 @@ const ContactInfo = () => {
                     <div className="method-icon"><Phone size={18} /></div>
                     <div>
                         <small>PHONE</small>
-                        <p>[Phone number placeholder]</p>
+                        <a href="tel:+923077277705"><p>+92 307 7277705</p></a>
                     </div>
                 </div>
 
@@ -25,7 +29,13 @@ const ContactInfo = () => {
                     <div className="method-icon"><MessageCircle size={18} /></div>
                     <div>
                         <small>WHATSAPP</small>
-                        <p>[WhatsApp number placeholder]</p>
+                        <a
+                          href={`${whatsappLink}?text=${whatsappMessage}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                            <p>+92 307 7277705</p>
+                        </a>
                     </div>
                 </div>
 
@@ -33,7 +43,7 @@ const ContactInfo = () => {
                     <div className="method-icon"><Mail size={18} /></div>
                     <div>
                         <small>EMAIL</small>
-                        <p>[Email address placeholder]</p>
+                        <a href='mailto:support@ApniKhushi.com'><p>support@ApniKhushi.com</p></a>
                     </div>
                 </div>
             </div>

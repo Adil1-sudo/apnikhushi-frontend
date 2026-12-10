@@ -1,7 +1,8 @@
-import React from 'react';
+import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, Users, Building2, LogOut, Bell } from 'lucide-react';
+import { LayoutDashboard, Users, Building2, LogOut, Bell, Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import logo from '../assets/Logo.png'
 import './AdminLayout.css';
 
 const AdminLayout = ({ children }) => {
@@ -10,13 +11,13 @@ const AdminLayout = ({ children }) => {
   const { user, logout } = useAuth();
 
   const handleLogout = () => { logout(); navigate('/login'); };
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
     <div className="admin-layout">
-      <aside className="admin-sidebar">
+      <aside className={`admin-sidebar ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
         <div className="sidebar-logo-area">
-          <div className="logo-circle">SC</div>
-          <span className="logo-text">ApniKhushi</span>
+          <img src={logo} alt="APNIKHUSHI" />
         </div>
         <p className="sidebar-role">ADMIN CONSOLE</p>
         <nav className="sidebar-nav">
@@ -38,6 +39,12 @@ const AdminLayout = ({ children }) => {
       <div className="admin-main">
         <header className="admin-topbar">
           <div className="topbar-left">
+            <button 
+            className="mobile-toggle" 
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
             <span className="breadcrumb">Admin Dashboard</span>
           </div>
           <div className="topbar-right">

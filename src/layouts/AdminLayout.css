@@ -25,6 +25,9 @@
     align-items: center;
     gap: 10px;
     margin-bottom: 5px;
+    img{
+        width: 180px;
+    }
 }
 
 .sidebar-logo-area .logo-circle {
@@ -228,7 +231,8 @@
         transform: translateX(-250%);
     }
     
-    .admin-sidebar.mobile-menu {
+    .admin-sidebar.mobile-open{
+        transition: all 0.5s linear;
         transform: translateX(0%);
     }
 

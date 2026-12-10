@@ -72,7 +72,7 @@ const VenueInquiry = ({ venueId }) => {
               <label>PHONE NUMBER *</label>
               <input
                 type="tel"
-                placeholder="0300 1234567"
+                placeholder="0307 7277705"
                 required
                 value={form.phone}
                 onChange={(e) => setForm({ ...form, phone: e.target.value })}

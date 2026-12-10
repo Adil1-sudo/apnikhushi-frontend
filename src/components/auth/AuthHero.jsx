@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Briefcase, FileText, Image as ImageIcon } from 'lucide-react';
+import logo from '../../assets/Logo.png';
 import './AuthHero.css';
 
 const AuthHero = () => {
@@ -9,11 +10,6 @@ const AuthHero = () => {
             <div className="auth-hero-overlay"></div>
 
             <div className="auth-hero-content">
-                {/* Logo */}
-                <Link to="/" className="auth-logo">
-                    <div className="logo-circle">SC</div>
-                    <span className="logo-text">ApniKhushi</span>
-                </Link>
 
                 {/* Bottom Text Area */}
                 <div className="auth-hero-bottom">

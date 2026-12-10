@@ -13,7 +13,7 @@ const ListVenueBenefits = () => {
         <section className="benefits-section container">
             <span className="section-label">WHY LIST YOUR VENUE?</span>
             <h2 className="benefits-title">
-                A simple way to be <span className="accent-text-italic">found</span> by<br />families in Sadiqabad
+                A simple way to be <span className="accent-text-italic">found</span> by<br />families in you own <span className="accent-text-italic">City</span>
             </h2>
 
             <div className="benefits-grid">
