@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { LayoutDashboard, MessageSquare, LogOut, HelpCircle, Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import logo from '../assets/Logo.png';
+;
 import './DashboardLayout.css';
 
 const DashboardLayout = ({ children }) => {
@@ -17,7 +17,7 @@ const DashboardLayout = ({ children }) => {
     <div className="dashboard-layout">
       <aside className={`dashboard-sidebar ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
         <div className="sidebar-logo-area">
-          <img src={logo} alt="APNIKHUSHI" />
+          <img src="/Logo.png" alt="ApniKhushi Logo" />
         </div>
         <p className="sidebar-role">VENDOR PORTAL</p>
 

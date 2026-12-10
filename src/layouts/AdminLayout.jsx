@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { LayoutDashboard, Users, Building2, LogOut, Bell, Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import logo from '../assets/Logo.png'
+
 import './AdminLayout.css';
 
 const AdminLayout = ({ children }) => {
@@ -17,7 +17,7 @@ const AdminLayout = ({ children }) => {
     <div className="admin-layout">
       <aside className={`admin-sidebar ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
         <div className="sidebar-logo-area">
-          <img src={logo} alt="APNIKHUSHI" />
+          <img src="/Logo.png" alt="ApniKhushi Logo" />
         </div>
         <p className="sidebar-role">ADMIN CONSOLE</p>
         <nav className="sidebar-nav">

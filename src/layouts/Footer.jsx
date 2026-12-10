@@ -6,7 +6,7 @@ import { BsInstagram } from "react-icons/bs";
 import { FaLinkedin } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
 import api from '../api/client';
-import logo from '../assets/Logo.png'
+
 import './Footer.css';
 
 const Footer = () => {
@@ -33,7 +33,7 @@ const Footer = () => {
         {/* Brand */}
         <div className="footer-brand">
           <div className="logo-area">
-            <img src={logo} alt="APNIKHUSHI" />
+            <img src="/Logo.png" alt="ApniKhushi Logo" />
           </div>
           <p>Helping families across Pakistan discover the perfect marriage hall or marquee — and helping venue owners get found.</p>
           <div className="social-links">
