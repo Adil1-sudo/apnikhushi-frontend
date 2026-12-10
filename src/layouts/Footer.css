@@ -121,8 +121,9 @@
 
 /* Responsive */
 @media (max-width: 992px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
+  .container.footer-grid {
+    display: flex;
+    flex-direction: column;
   }
 
   .footer-bottom {
@@ -135,10 +136,6 @@
 @media (max-width: 576px) {
   .footer-brand.logo-area {
     margin: 0% 0%;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
   }
 
   .footer-bottom {
