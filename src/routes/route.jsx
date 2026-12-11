@@ -20,6 +20,7 @@ import CustomerInquiries from '../pages/CustomerInquiries';
 import VendorManagement from '../pages/VendorManagement';
 import RegisterVendor from '../pages/RegisterVendor';
 import VenueListingsManagement from '../pages/VenueListingsManagement';
+import ContactMessages from '../pages/ContactMessages';
 
 import PrivacyPolicy from '../pages/PrivacyPolicy';
 import TermsConditions from '../pages/TermsConditions';
@@ -105,7 +106,11 @@ const route = createBrowserRouter([
             {
               path: "register-vendor",
               element: <RegisterVendor />
-            }
+            },
+            {
+              path: "contact-messages",
+              element: <ContactMessages />
+            },
           ]
         }
     ])
