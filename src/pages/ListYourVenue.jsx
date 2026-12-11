@@ -28,7 +28,7 @@ const ListYourVenue = () => {
             Contact Us <ArrowRight size={16}/>
           </Link>
           <a
-            href="https://wa.me/923077277705"
+            href="https://wa.me/923156723594"
             target="_blank"
             rel="noreferrer"
             className="btn-hero-whatsapp"

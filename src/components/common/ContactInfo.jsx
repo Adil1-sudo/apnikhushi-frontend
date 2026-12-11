@@ -6,7 +6,7 @@ import { FaLinkedin } from "react-icons/fa6";
 import './ContactInfo.css';
 
 const ContactInfo = () => {
-  const whatsappLink = 'https://wa.me/923077277705';
+  const whatsappLink = 'https://wa.me/923156723594';
   const whatsappMessage = encodeURIComponent(
     "Assalam-o-Alaikum ApniKhushi! I'm reaching out from your Contact Us page. I'd like to know more about listing my venue / booking a venue. Please help."
   );
@@ -21,7 +21,7 @@ const ContactInfo = () => {
                     <div className="method-icon"><Phone size={18} /></div>
                     <div>
                         <small>PHONE</small>
-                        <a href="tel:+923077277705"><p>+92 307 7277705</p></a>
+                        <a href="tel:+923156723594"><p>+92 315 6723594</p></a>
                     </div>
                 </div>
 
@@ -34,7 +34,7 @@ const ContactInfo = () => {
                           target="_blank"
                           rel="noreferrer"
                         >
-                            <p>+92 307 7277705</p>
+                            <p>+92 315 6723594</p>
                         </a>
                     </div>
                 </div>

@@ -34,7 +34,7 @@ const DashboardLayout = ({ children }) => {
           <div className="help-box">
             <strong>Need help?</strong>
             <p>Our team can fill in your profile for you live over the phone.</p>
-            <a href="tel:+923077277705">0307 7277705</a>
+            <a href="tel:+923156723594">0315 6723594</a>
           </div>
           <button className="logout-btn" onClick={handleLogout}><LogOut size={18} /> Logout</button>
         </div>

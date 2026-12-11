@@ -78,7 +78,7 @@ const Footer = () => {
         <div className="footer-contact">
           <h4>CONTACT US</h4>
           <ul>
-            <li><a href="tel:+923077277705"><PhoneCall size={16}/> +92 307 7277705</a></li>
+            <li><a href="tel:+923156723594"><PhoneCall size={16}/> +92 315 6723594</a></li>
             <li><a href="mailto:support@apnikhushi.com"><HelpCircle size={16}/> support@ApniKhushi.com</a></li>
             <li><CheckCircle2 size={16}/> Mon – Sat, 10am – 6pm</li>
           </ul>
