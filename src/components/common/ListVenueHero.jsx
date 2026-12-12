@@ -22,9 +22,13 @@ const ListVenueHero = () => {
                 </p>
 
                 <div className="hero-action-buttons">
-                    <button className="btn-hero-primary">
+                    <a
+                      href="/contact"
+                      className="btn-hero-primary"
+                      style={{ textDecoration: 'none' }}
+                    >
                         Register Your Venue <ArrowRight size={18} />
-                    </button>
+                    </a>
                     <a
                       href="https://wa.me/923156723594"
                       target="_blank"
@@ -32,7 +36,7 @@ const ListVenueHero = () => {
                       className="btn-hero-whatsapp"
                       style={{ textDecoration: 'none' }}
                     >
-                        <MessageCircle size={16}/> WhatsApp
+                        <MessageCircle size={16}/> Contact Us on WhatsApp
                     </a>
                 </div>
 
