@@ -1,0 +1,39 @@
+# ===== All crawlers =====
+User-agent: *
+Allow: /
+
+# ===== Disallow private / authenticated areas =====
+Disallow: /vendor/
+Disallow: /admin/
+Disallow: /login
+Disallow: /forgot-password
+
+# ===== Disallow search result pages (avoid duplicate content) =====
+Disallow: /venues?*
+Disallow: /venues/*?*
+
+# ===== Allow specific paths even if under disallowed parents =====
+Allow: /venues
+Allow: /venues/
+Allow: /about
+Allow: /contact
+Allow: /list-venue
+Allow: /privacy
+Allow: /terms
+Allow: /cookies
+
+# ===== Block aggressive / useless bots =====
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# ===== Sitemap location =====
+Sitemap: https://apnikhushi.com/sitemap.xml
