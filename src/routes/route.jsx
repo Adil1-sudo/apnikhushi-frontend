@@ -26,6 +26,8 @@ import PrivacyPolicy from '../pages/PrivacyPolicy';
 import TermsConditions from '../pages/TermsConditions';
 import CookiePolicy from '../pages/CookiePolicy';
 
+import NotFound from './pages/NotFound';
+
 const route = createBrowserRouter([
         {
             path: '/',
@@ -70,6 +72,10 @@ const route = createBrowserRouter([
                 {
                     path: '/login',
                     element: <Login />,                            
+                },
+                {
+                    path: '*',
+                    element: <NotFound />,                            
                 }
             ]
         },
