@@ -26,7 +26,7 @@ import PrivacyPolicy from '../pages/PrivacyPolicy';
 import TermsConditions from '../pages/TermsConditions';
 import CookiePolicy from '../pages/CookiePolicy';
 
-import NotFound from './pages/NotFound';
+import NotFound from '../pages/NotFound';
 
 const route = createBrowserRouter([
         {
