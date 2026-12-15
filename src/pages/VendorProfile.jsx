@@ -63,18 +63,41 @@ const VendorProfile = () => {
   };
 
   // Called by sidebar "Save Changes" button
-  const handleSaveAll = async () => {
-    if (!draft) return;
-    setSaving(true);
-    try {
-      const { data } = await api.put('/vendor/profile', draft);
-      setProfile(p => ({ ...p, venue: data.profile }));
-      setDraft(buildDraftFromVenue(data.profile));
-      alert('✅ All changes saved');
-    } catch (err) {
-      alert('❌ ' + (err.response?.data?.message || 'Save failed'));
-    } finally { setSaving(false); }
-  };
+const handleSaveAll = async () => {
+  if (!draft || saving) return;
+
+  setSaving(true);
+
+  try {
+    const { data } = await api.put('/vendor/profile', draft);
+
+    setProfile(prev => ({
+      ...prev,
+      venue: data.profile
+    }));
+
+    setDraft(buildDraftFromVenue(data.profile));
+
+    alert('✅ All changes saved');
+
+  } catch (err) {
+    console.error('SAVE PROFILE ERROR:', {
+      message: err.message,
+      response: err.response?.data,
+      status: err.response?.status
+    });
+
+    const message =
+      err.response?.data?.message ||
+      err.message ||
+      'Save failed';
+
+    alert('❌ ' + message);
+
+  } finally {
+    setSaving(false);
+  }
+};
 
   // Called by sidebar "Publish" button
   const handlePublish = async () => {
