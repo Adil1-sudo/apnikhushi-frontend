@@ -47,7 +47,7 @@ const VenuePackages = ({ packages = [], venue }) => {
               )}
               <ul className="pkg-features">
                 {(pkg.features || []).map((f, i) => (
-                  <li key={i}><Check size={16} /> {f}</li>
+                  <li key={i}><Check size={16} /> <span className="package_text">{f}</span></li>
                 ))}
               </ul>
 

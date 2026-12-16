@@ -8,7 +8,7 @@ const VenueLocation = ({ venue }) => {
   const [copied, setCopied] = React.useState(false);
 
   const copyAddress = () => {
-    const full = [venue.address, venue.area, venue.city, venue.province].filter(Boolean).join(', ');
+    const full = [venue.address, venue.city, venue.province].filter(Boolean).join(', ');
     navigator.clipboard.writeText(full);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);

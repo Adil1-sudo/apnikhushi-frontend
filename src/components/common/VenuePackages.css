@@ -28,19 +28,27 @@
 }
 
 .packages-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
+    width: 100%;
+    padding: 20px 0px;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    flex-direction: row;
     align-items: stretch;
+    justify-content: start;
 }
 
 .package-card {
+    width: 30%;
     background-color: var(--color-bg-card);
     border: 1px solid var(--color-border);
     border-radius: var(--border-radius-lg);
     padding: 30px;
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
+    margin: 0% auto;
     position: relative;
 }
 
@@ -173,7 +181,23 @@
 
 @media (max-width: 992px) {
     .packages-grid {
-        grid-template-columns: 1fr;
+        width: 100%;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: scroll;
+        white-space: nowrap;
+    }
+
+    .package-card {
+        width: 60%;
+    }
+
+    .pkg-description {
+        white-space: wrap;
+    }
+
+    .package_text{
+        text-wrap: wrap;
     }
 
     .package-card.popular {
@@ -186,7 +210,11 @@
         gap: 15px;
     }
 }
-
+@media (max-width: 500px) {
+    .package-card{
+        width: 90%;
+    }
+}
 .pkg-price {
     font-size: 2rem;
     font-family: var(--font-heading);
