@@ -31,5 +31,5 @@ api.interceptors.response.use(
   }
 );
 
-export const UPLOADS_URL = import.meta.env.VITE_UPLOADS_URL || 'http://localhost:5000';
+export const UPLOADS_URL = import.meta.env.VITE_UPLOADS_URL;
 export default api;
